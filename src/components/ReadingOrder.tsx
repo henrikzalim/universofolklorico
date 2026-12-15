@@ -42,7 +42,7 @@ function Timeline() {
             <div className="reading-head" aria-hidden="true">
               {!r.main && (
                 <svg className="reading-branch" viewBox="0 0 100 100" preserveAspectRatio="none">
-                  <path d="M0 0 C32 0 50 28 50 100" />
+                  <path d="M0 0 C38 0 50 40 50 100" />
                 </svg>
               )}
               <span className="reading-node">{i + 1}</span>
