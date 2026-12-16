@@ -23,7 +23,7 @@ export const readingOrder: Reading[] = [
   { title: "Os Filhos da Origem", note: "Extra · contos", color: "#8a6219", ornament: "sol" },
   { title: "A Guerra do Silêncio", note: "Extra", color: "#1c1412", ornament: "lua" },
   { main: true, title: books[0].title, note: books[0].genre, cover: books[0].coverImage, color: books[0].color, ornament: books[0].ornament },
-  { series: "Dossiê Folk-Lore", title: "A Base Caeté", note: during, color: "#4d0812", ornament: "olho" },
+  { series: "Dossiê Folk-Lore", title: "A Base Caeté", note: during, cover: "livros/dossie-folk-lore-base-caete-capa.webp", color: "#4d0812", ornament: "olho" },
   { series: "Crônicas Folk-Lore", title: "Ysani Sozinha", note: during, color: "#14392b", ornament: "pena" },
   { main: true, series: "Projeto Folk-Lore", title: "BREU", color: "#0f2d25", ornament: "estrela" },
   { main: true, series: "Projeto Folk-Lore", title: "FAGULHA", color: "#a1161d", ornament: "chama" },
