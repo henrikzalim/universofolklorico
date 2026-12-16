@@ -16,9 +16,11 @@ export function CoverArt({ book }: { book: Book }) {
   );
 }
 
-/** largura da lombada na tela, em px */
+/** largura da lombada na estante, em px. Lombadas muito finas (proporção real) ganham um mínimo para aparecer;
+ *  na apresentação o livro continua na proporção real. */
+const SHELF_MIN_SPINE = 34;
 export const spineWidth = (book: Book, scale: number, widen: number) =>
-  Math.round(book.spineRatio ? book.height * scale * book.spineRatio : book.thickness * widen);
+  Math.max(Math.round(book.spineRatio ? book.height * scale * book.spineRatio : book.thickness * widen), Math.round(SHELF_MIN_SPINE * scale));
 
 interface Props { book: Book; scale: number; widen: number; active: boolean; setActive: (id: string | null) => void; onOpen: (id: string) => void }
 
