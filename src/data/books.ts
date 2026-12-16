@@ -80,3 +80,21 @@ books[0] = {
   color: "#1d3320",
   height: 340,
 };
+
+// Títulos da ordem de leitura (Universo) que também ficam no Acervo.
+// Detalhes (sinopse, edição, compra) ficam em branco por enquanto.
+const acervo: [number, Partial<Book>][] = [
+  [1, { title: "Os Filhos da Origem", color: "#8a6219", ornament: "sol" }],
+  [2, { title: "A Guerra do Silêncio", color: "#1c1412", ornament: "lua" }],
+  [3, {
+    title: "Dossiê Folk-Lore: A Base Caeté", color: "#4d0812", ornament: "olho",
+    coverImage: "livros/dossie-folk-lore-base-caete-capa.webp",
+    spineImage: "livros/dossie-folk-lore-base-caete-lombada.webp",
+    backImage: "livros/dossie-folk-lore-base-caete-contracapa.webp",
+    coverRatio: 860 / 1298, spineRatio: 49 / 1298,
+  }],
+  [4, { title: "Crônicas Folk-Lore: Ysani Sozinha", color: "#14392b", ornament: "pena" }],
+  [5, { title: "Projeto Folk-Lore: BREU", color: "#0f2d25", ornament: "estrela" }],
+  [6, { title: "Projeto Folk-Lore: FAGULHA", color: "#a1161d", ornament: "chama" }],
+];
+for (const [i, data] of acervo) books[i] = { ...books[i], ...data };
