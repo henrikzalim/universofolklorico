@@ -96,7 +96,14 @@ const acervo: [number, Partial<Book>][] = [
     backImage: "livros/dossie-folk-lore-base-caete-contracapa.webp",
     coverRatio: 860 / 1298, spineRatio: 49 / 1298,
   }],
-  [4, { title: "Crônicas Folk-Lore: Ysani Sozinha", color: "#14392b", ornament: "pena" }],
+  [4, {
+    title: "Crônicas Folk-Lore: Ysani Sozinha", color: "#14392b", ornament: "pena",
+    coverImage: "livros/ysani-sozinha-capa.webp",
+    spineImage: "livros/ysani-sozinha-lombada.webp",
+    backImage: "livros/ysani-sozinha-contracapa.webp",
+    spineShelf: "livros/ysani-sozinha-lombada-estante.webp",
+    coverRatio: 852 / 1298, spineRatio: 48 / 1298,
+  }],
   [5, { title: "Projeto Folk-Lore: BREU", color: "#0f2d25", ornament: "estrela" }],
   [6, { title: "Projeto Folk-Lore: FAGULHA", color: "#a1161d", ornament: "chama" }],
 ];
