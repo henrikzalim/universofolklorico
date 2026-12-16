@@ -141,3 +141,8 @@ dt { font-weight: 600; } dd { margin: 0 0 0 auto; text-align: right; }
 .turn-hint { margin: 14px 16px 24px; text-align: center; font-style: italic; font-size: .92rem; color: #e6d0a4; }
 .turn-hint button { display: block; margin: 8px auto 0; min-height: 40px; padding: .2rem 1rem; background: none; border: 1px solid var(--gold-lo); color: var(--gold-hi); font: .92rem var(--display); cursor: pointer; }
 @media (max-width: 800px) { .viewer { padding-inline: 24px; } }
+
+/* lombada da estante: título e autor em destaque sobre o fundo da capa (sem texto impresso) */
+.spine .spine-title.big { font-size: .84rem; line-height: 1.15; letter-spacing: .01em; white-space: normal; flex: 1 1 0; min-height: 0; color: #f7d6ea; text-shadow: 0 -1px 0 rgb(0 0 0 / .8), 0 0 10px rgb(255 150 210 / .35); }
+.spine .spine-author { writing-mode: vertical-rl; flex: none; font: .8rem var(--display); letter-spacing: .08em; color: #f7d6ea; text-shadow: 0 -1px 0 rgb(0 0 0 / .8); white-space: nowrap; }
+.spine.art > :not(img) { position: relative; z-index: 1; }

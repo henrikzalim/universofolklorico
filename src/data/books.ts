@@ -19,6 +19,8 @@ export interface Book {
   buyUrl?: string;
   coverImage?: string;
   spineImage?: string;
+  /** lombada só para a estante (fundo sem texto; título e autor em HTML por cima) */
+  spineShelf?: string;
   backImage?: string;
   /** proporções largura/altura das imagens, para o livro não distorcer nem cortar */
   coverRatio?: number;
@@ -90,6 +92,7 @@ const acervo: [number, Partial<Book>][] = [
     title: "Dossiê Folk-Lore: A Base Caeté", color: "#4d0812", ornament: "olho",
     coverImage: "livros/dossie-folk-lore-base-caete-capa.webp",
     spineImage: "livros/dossie-folk-lore-base-caete-lombada.webp",
+    spineShelf: "livros/dossie-folk-lore-base-caete-lombada-estante.webp",
     backImage: "livros/dossie-folk-lore-base-caete-contracapa.webp",
     coverRatio: 860 / 1298, spineRatio: 49 / 1298,
   }],

@@ -69,14 +69,22 @@ export function Book3D({ book, scale, widen, active, setActive, onOpen }: Props)
           x: spring, y: spring,
         }}
       >
-        <span className={`face spine${book.spineImage ? " art" : ""}`}>
-          {book.spineImage ? <img src={book.spineImage} alt="" /> : (
+        <span className={`face spine${book.spineImage || book.spineShelf ? " art" : ""}`}>
+          {book.spineShelf && <img src={book.spineShelf} alt="" />}
+          {!book.spineImage && !book.spineShelf ? (
             <>
               <span className="band b1" /><span className="spine-vol">{book.volume}</span><span className="band b2" />
               <span className="spine-title">{book.title}</span>
               <span className="band b3" /><Emblem name={book.ornament} className="spine-emblem" /><span className="band b4" />
             </>
-          )}
+          ) : book.spineShelf ? (
+            <>
+              <span className="band b1" /><span className="spine-vol">{book.volume}</span><span className="band b2" />
+              <span className="spine-title big">{book.title.split(": ").flatMap((t, i) => (i ? [<br key={`b${i}`} />, t] : [t]))}</span>
+              <span className="spine-author">Henrik Zalim</span>
+              <span className="band b3" /><span className="band b4" />
+            </>
+          ) : <img src={book.spineImage} alt="" />}
         </span>
         <span className={`face cover${book.coverImage ? " art" : ""}`}>
           <CoverArt book={book} />
