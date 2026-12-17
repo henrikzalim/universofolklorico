@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "motion/react";
 import { Emblem, SectionTitle } from "../components/Ornaments";
 import { ReadingOrder } from "../components/ReadingOrder";
+import { SecretShelf } from "../components/SecretShelf";
 import { Reveal } from "../components/Reveal";
 import { categories, type Entry } from "../data/universe";
 
@@ -75,6 +76,9 @@ export function Universe() {
           </div>
         </motion.section>
       </AnimatePresence>
+      <Reveal>
+        <SecretShelf />
+      </Reveal>
     </div>
   );
 }

@@ -124,3 +124,21 @@ blockquote { margin: 2rem 0; padding: 1.4rem 0; border-block: 3px double var(--g
 .reading-arrows button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--gold); background: var(--wine); color: var(--gold-hi); font: 1.2rem var(--body); cursor: pointer; transition: opacity .3s; }
 .reading-arrows button:disabled { opacity: .3; cursor: default; }
 @media (max-width: 480px) { .reading-track { --main-w: 188px; --side-w: 132px; } }
+
+/* estante secreta: mais sombria, trancada, com volumes lacrados */
+.secret { --ink: #0c0304; margin: 4rem auto 2rem; max-width: 960px; padding: 2.6rem 1.4rem 2.2rem; text-align: center; border: 1px solid rgb(120 20 28 / .7); background: radial-gradient(ellipse at 50% 0%, rgb(90 10 18 / .55), transparent 65%), var(--ink); box-shadow: inset 0 0 60px rgb(0 0 0 / .8), 0 0 0 4px #0c0304, 0 0 0 5px rgb(120 20 28 / .45); }
+.secret-door { max-width: 520px; margin: 0 auto 2rem; }
+.secret-lock { display: inline-grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; color: #d9a85a; background: radial-gradient(circle at 35% 30%, #5a1218, #2a0508 70%); box-shadow: inset 0 0 0 1px rgb(217 168 90 / .5), 0 0 22px rgb(150 20 30 / .5); }
+.secret-kicker { margin: 1.1rem 0 .2rem; font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: #a8323a; }
+.secret h3 { margin: 0 0 .7rem; font: 2rem var(--display); color: #e8c48a; text-shadow: 0 0 18px rgb(160 20 30 / .45); }
+.secret-lead { margin: 0 auto 1rem; max-width: 42ch; font-style: italic; line-height: 1.6; color: #b99a78; }
+.secret-soon { display: inline-block; margin: 0; padding: .4rem 1.1rem; border: 1px dashed rgb(217 168 90 / .5); color: #d9a85a; letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; }
+.secret-spines { display: flex; justify-content: center; align-items: flex-end; gap: 10px; margin: 0; padding: 0 0 .6rem; list-style: none; border-bottom: 6px solid #1e0a0b; }
+.secret-spines li { position: relative; width: 44px; height: 150px; border-radius: 3px 3px 0 0; background: linear-gradient(90deg, #000 0, #2a0a0d 18%, #14060a 60%, #000 100%); box-shadow: inset 0 0 0 1px rgb(120 20 28 / .55); display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 10px 0; }
+.secret-spines li:nth-child(2) { height: 176px; }
+.secret-spines li:nth-child(4) { height: 136px; }
+.secret-seal { color: #7e1820; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #3f0a10, #14050a); box-shadow: 0 0 0 1px rgb(120 20 28 / .7); }
+.secret-seal svg { width: 14px; height: 14px; }
+.secret-no { font: .9rem var(--display); color: #6a2a2e; }
+@media (max-width: 480px) { .secret-spines { gap: 6px; } .secret-spines li { width: 34px; } .secret h3 { font-size: 1.6rem; } }
+@media (prefers-reduced-motion: reduce) { .secret * { transition: none !important; } }
