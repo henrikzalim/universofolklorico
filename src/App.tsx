@@ -40,7 +40,7 @@ export function App() {
 
   useEffect(() => {
     const r = routes.find((x) => x.id === shown)!;
-    document.title = shown === "inicio" ? "Universo Folklórico" : `${r.label} · Universo Folklórico`;
+    document.title = shown === "inicio" ? "Universo Folklórico | Cultura, Folclore e Tradições" : `${r.label} · Universo Folklórico`;
     if (navigated.current) document.querySelector<HTMLElement>("main h1")?.focus({ preventScroll: true });
   }, [shown]);
 
